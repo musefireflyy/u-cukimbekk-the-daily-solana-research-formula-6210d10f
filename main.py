@@ -3,6 +3,7 @@
 
 Writes the daily Solana market-research + alerting workflow formula to
 /output/entry.txt. Deterministic, offline, no network, no secrets.
+The formula is written verbatim; the program only validates its length.
 """
 
 import os
